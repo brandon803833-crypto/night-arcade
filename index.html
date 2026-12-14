@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">N</span><span> NIGHT<span class="muted">ARCADE</span></span></a>
+    <div class="top-actions"><span class="status-dot"></span><span>GAME LIBRARY</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">YOUR PERSONAL ARCADE</div>
+      <h1>Find your next <span>game.</span></h1>
+      <p>A clean home for your game collection. Add your own HTML games and launch them here.</p>
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search games..." autocomplete="off">
+        <kbd>SEARCH</kbd>
+      </label>
+    </section>
+
+    <section class="library-head">
+      <div><div class="eyebrow">THE COLLECTION</div><h2>All games <span id="game-count">0</span></h2></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="Arcade">Arcade</button>
+        <button class="filter" data-category="Puzzle">Puzzle</button>
+        <button class="filter" data-category="Action">Action</button>
+        <button class="filter" data-category="Other">Other</button>
+      </div>
+    </section>
+
+    <section id="game-grid" class="game-grid" aria-live="polite"></section>
+    <div id="empty-state" class="empty-state" hidden>
+      <div class="empty-icon">＋</div><h3>Your library is ready</h3>
+      <p>Add HTML games to the <code>games</code> folder, then add their details in <code>games.js</code>.</p>
+    </div>
+
+    <footer> NIGHT ARCADE <span>·</span> YOUR GAMES, YOUR SPACE</footer>
+  </main>
+
+  <div class="player" id="player" hidden>
+    <div class="player-bar">
+      <div><span class="status-dot"></span><strong id="player-title">Now playing</strong></div>
+      <div class="player-actions">
+        <a id="open-new-tab" href="#" target="_blank" rel="noopener">Open in new tab ↗</a>
+        <button id="close-player" aria-label="Close game">✕</button>
+      </div>
+    </div>
+    <iframe id="game-frame" title="Game player" allow="fullscreen; autoplay; gamepad" allowfullscreen></iframe>
+  </div>
+
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
