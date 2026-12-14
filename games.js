@@ -1,18 +1,23 @@
-/*
-  ADD YOUR GAMES HERE.
-  1. Put each game's .html file inside the games folder.
-  2. Add one object below. The file path must match the filename exactly.
-  3. Save and upload the whole website folder.
-
-  Example:
-  {
-    title: "My Game",
-    file: "games/my-game.html",
-    category: "Arcade", // Arcade, Puzzle, Action, or Other
-    description: "A short description.",
-    icon: "🎮"
-  },
-*/
 const GAMES = [
-  // Add your games below this line:
+  {
+    title: "Wrestle Bros",
+    file: "games/wrestle-bros.html",
+    category: "Action",
+    description: "Fun wrestling game.",
+    icon: "🤼"
+  },
+  {
+    title: "Cookie Clicker",
+    file: "games/cookie-clicker.htm",
+    category: "Arcade",
+    description: "Click cookies and build your cookie empire.",
+    icon: "🍪"
+  },
+  {
+    title: "Wheelie Bike",
+    file: "games/wheelie-bike.html",
+    category: "Action",
+    description: "Balance your bike and perform wheelies.",
+    icon: "🚲"
+  }
 ];
